@@ -1,0 +1,5 @@
+azs         = ["us-west-2a"]
+gcp_project = "your-gcp-project-id"
+
+# Leave admin_password out of this file and pass it as an environment variable:
+#   export TF_VAR_admin_password='...'
